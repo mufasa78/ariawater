@@ -10,7 +10,13 @@
   },
   "redirects": [
     {
-      "source": "https://www.aritwin.co.ke/:path*",
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.aritwin.co.ke"
+        }
+      ],
       "destination": "https://aritwin.co.ke/:path*",
       "permanent": true
     }
